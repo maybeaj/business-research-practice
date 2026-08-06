@@ -1,0 +1,6 @@
+# OMC operational state (session-local, not shareable)
+.omc/
+!.omc/skills/
+
+# macOS
+.DS_Store
